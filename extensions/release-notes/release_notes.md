@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.10](https://github.com/l-nmch/provider-incus/compare/v0.1.9...v0.1.10) (2026-12-24)
+
+
+### Bug Fixes
+
+* **deps:** update all non-major go dependencies ([f2efd47](https://github.com/l-nmch/provider-incus/commit/f2efd47831cce5d1bd248d9e787a9ed47c5793b3))
+
 ## [0.1.9](https://github.com/l-nmch/provider-incus/compare/v0.1.8...v0.1.9) (2026-11-27)
 
 
